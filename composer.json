@@ -1,0 +1,15 @@
+{
+    "name": "davi/lista",
+    "autoload": {
+        "psr-4": {
+            "Davi\\Lista\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "lucafo13",
+            "email": "odavilucas587@gmail.com"
+        }
+    ],
+    "require": {}
+}
