@@ -11,6 +11,14 @@
         public function getSalary():float{
             return $this->salary;
         }
+        public function setSalary(float $newS){
+            if($newS <= 0){
+                throw new Exception("The new salary must be more than zero");
+                
+            }
+            $this->salary = $newS;
+        }
+
     }
 
 ?>

@@ -1,4 +1,10 @@
+<?php
+    require __DIR__ . "/../../vendor/autoload.php";
+    function disc(mixed $obj){
+        return $obj->calculateDiscount();
+    }
 
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

@@ -1,8 +1,8 @@
 <?php
     require __DIR__ .  "/../../vendor/autoload.php";
-
-       class Product{
-
+    require __DIR__ . "/Interfaces/Discountable.php";
+       class Product implements Discountable{
+        
         public function __construct(private string $name,
         private float $price,
         private string $description,
@@ -61,7 +61,10 @@
             }
             $this->price = $this->price - $desconto;
         }
-
+        public function calculateDiscount():float{
+            $dis = 0.3;
+            return $this->price - ($this->price * $dis); 
+        }
         public function IsAvaible(){
             if($this->stock > 0){
                 return true;
