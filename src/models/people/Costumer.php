@@ -1,7 +1,6 @@
 <?php
-
-    require __DIR__ . "/../Person.php";
-    require_once __DIR__ . "/../../models/Product.php";
+    use app\models\Person;
+    use app\models\Product;
     class Costumer extends Person{
         protected array $stuff = [];
         public function buy(Product $product): string{

@@ -1,4 +1,5 @@
 <?php
+use app\models\Interfaces\Discountable;
     require __DIR__ .  "/../../vendor/autoload.php";
     require __DIR__ . "/Interfaces/Discountable.php";
        class ProductPremium implements Discountable{

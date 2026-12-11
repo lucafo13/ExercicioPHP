@@ -1,6 +1,6 @@
 <?php
-require __DIR__ . "/../models/Product.php";
-    session_start();
+    use app\models\Product;
+session_start();
     if(!isset($_SESSION["produto"])){
         $_SESSION["produto"] = [];
     }

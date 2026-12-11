@@ -1,7 +1,6 @@
 <?php
 
-    require __DIR__ . "/../abstract/Payment.php";
-
+    use app\models\abstract\Payment;
     class CreditCard extends Payment{
         public function __construct(float $amount, private int $num){
             parent::__construct($amount);

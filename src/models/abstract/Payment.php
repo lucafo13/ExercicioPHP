@@ -1,5 +1,5 @@
 <?php
-
+    namespace app\models\abstract;
     abstract class Payment{
         public function __construct(protected float $amount)
         {

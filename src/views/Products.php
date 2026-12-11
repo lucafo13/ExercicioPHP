@@ -1,8 +1,8 @@
 <?php
-    require_once __DIR__ . "/../models/Product.php";
-    require_once __DIR__ . "/../../vendor/autoload.php";
-    require_once __DIR__ . "/../models/cart.php";
-    if(!isset($_SESSION["cart"])){
+    use app\models\Product;
+require_once __DIR__ . "/../../vendor/autoload.php";
+    use app\models\Cart;
+if(!isset($_SESSION["cart"])){
         $_SESSION["cart"] = new Cart();
     }
     function disc(mixed $obj){

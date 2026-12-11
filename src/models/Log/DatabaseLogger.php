@@ -1,7 +1,6 @@
 <?php
 
-    require __DIR__ . "/../Interfaces/LoggerInterface.php";
-
+use app\models\Interfaces\LoggerInterface;
     class DatabaseLogger implements LoggerInterface{
         public function Log():string{
             return "DAtabaselogging...";

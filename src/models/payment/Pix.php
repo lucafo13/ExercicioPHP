@@ -1,6 +1,7 @@
 <?php
 
-    require __DIR__ . "/../abstract/Payment.php";
+    use app\models\abstract\Payment;
+    
 
     class Pix extends Payment{
         public function pay(float $valor){

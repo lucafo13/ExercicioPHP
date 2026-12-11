@@ -2,7 +2,7 @@
     "name": "davi/lista",
     "autoload": {
         "psr-4": {
-            "Davi\\Lista\\": "src/"
+            "App\\": "src/"
         }
     },
     "authors": [

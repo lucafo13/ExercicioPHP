@@ -1,7 +1,6 @@
 <?php
 
-    require __DIR__ . "/../Person.php";
-
+    use app\models\Person;
     class Employee extends Person{
         public function __construct(
             string $name,

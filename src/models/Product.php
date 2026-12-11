@@ -1,6 +1,8 @@
 <?php
+    namespace App\models;
+
+    use app\models\Interfaces\Discountable;
     require_once __DIR__ .  "/../../vendor/autoload.php";
-    require_once __DIR__ . "/Interfaces/Discountable.php";
        class Product implements Discountable{
         
         public function __construct(private string $name,
@@ -10,7 +12,7 @@
 
         public function SetPrice(float $pr){
             if($pr <= 0){
-                throw new Exception("The new price must be more than zero");
+                throw new \Exception("The new price must be more than zero");
             }
 
             $this->price = $pr;
@@ -21,7 +23,7 @@
         }
         public function SetName(string $newN):void{
             if(empty($newN)){
-                throw new Exception("The new name must be smt");
+                throw new \Exception("The new name must be smt");
                 
             }
             $this->name = $newN;
@@ -31,7 +33,7 @@
         }
         public function SetDescription(string $newD):void{
             if(empty($newD)){
-                throw new Exception("The new description must be smt bro lock in");
+                throw new \Exception("The new description must be smt bro lock in");
                 
             }
             $this->description = $newD;
@@ -42,7 +44,7 @@
         }
         public function SetStock(int $newS){
             if($newS <= 0){
-                throw new Exception("The stock of the product must be more than 0.");
+                throw new \Exception("The stock of the product must be more than 0.");
                 
             }
             $this->stock = $newS;
@@ -57,7 +59,7 @@
         public function ApplyDiscount(float $percentage){
             $desconto = ($this->price * $percentage) / 100;
             if(($this->price - $desconto) <= 0){
-                throw new Exception("The discount result must be more than 0");
+                throw new \Exception("The discount result must be more than 0");
             }
             $this->price = $this->price - $desconto;
         }
