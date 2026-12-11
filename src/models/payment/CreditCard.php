@@ -1,6 +1,6 @@
 <?php
-
-    use app\models\abstract\Payment;
+    namespace App\models\payment;
+    use App\models\abstract\Payment;
     class CreditCard extends Payment{
         public function __construct(float $amount, private int $num){
             parent::__construct($amount);

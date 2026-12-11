@@ -1,6 +1,7 @@
 <?php
-    use app\models\Person;
-    use app\models\Product;
+    namespace App\models\people;
+    use App\models\Person;
+    use App\models\Product;
     class Costumer extends Person{
         protected array $stuff = [];
         public function buy(Product $product): string{

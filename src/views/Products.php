@@ -1,7 +1,7 @@
 <?php
-    use app\models\Product;
-require_once __DIR__ . "/../../vendor/autoload.php";
-    use app\models\Cart;
+    namespace App\views;
+use App\models\Product;
+    use App\models\Cart;
 if(!isset($_SESSION["cart"])){
         $_SESSION["cart"] = new Cart();
     }

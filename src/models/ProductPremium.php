@@ -1,7 +1,6 @@
 <?php
-use app\models\Interfaces\Discountable;
-    require __DIR__ .  "/../../vendor/autoload.php";
-    require __DIR__ . "/Interfaces/Discountable.php";
+    namespace App\models;
+use App\models\Interfaces\Discountable;
        class ProductPremium implements Discountable{
         
         public function __construct(private string $name,
@@ -11,7 +10,7 @@ use app\models\Interfaces\Discountable;
 
         public function SetPrice(float $pr){
             if($pr <= 0){
-                throw new Exception("The new price must be more than zero");
+                throw new \Exception("The new price must be more than zero");
             }
 
             $this->price = $pr;
@@ -22,7 +21,7 @@ use app\models\Interfaces\Discountable;
         }
         public function SetName(string $newN):void{
             if(empty($newN)){
-                throw new Exception("The new name must be smt");
+                throw new \Exception("The new name must be smt");
                 
             }
             $this->name = $newN;
@@ -32,7 +31,7 @@ use app\models\Interfaces\Discountable;
         }
         public function SetDescription(string $newD):void{
             if(empty($newD)){
-                throw new Exception("The new description must be smt bro lock in");
+                throw new \Exception("The new description must be smt bro lock in");
                 
             }
             $this->description = $newD;
@@ -43,7 +42,7 @@ use app\models\Interfaces\Discountable;
         }
         public function SetStock(int $newS){
             if($newS <= 0){
-                throw new Exception("The stock of the product must be more than 0.");
+                throw new \Exception("The stock of the product must be more than 0.");
                 
             }
             $this->stock = $newS;
@@ -58,7 +57,7 @@ use app\models\Interfaces\Discountable;
         public function ApplyDiscount(float $percentage){
             $desconto = ($this->price * $percentage) / 100;
             if(($this->price - $desconto) <= 0){
-                throw new Exception("The discount result must be more than 0");
+                throw new \Exception("The discount result must be more than 0");
             }
             $this->price = $this->price - $desconto;
         }

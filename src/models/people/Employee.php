@@ -1,6 +1,6 @@
 <?php
-
-    use app\models\Person;
+    namespace App\models\people;
+    use App\models\Person;
     class Employee extends Person{
         public function __construct(
             string $name,
@@ -12,7 +12,7 @@
         }
         public function setSalary(float $newS){
             if($newS <= 0){
-                throw new Exception("The new salary must be more than zero");
+                throw new \Exception("The new salary must be more than zero");
                 
             }
             $this->salary = $newS;

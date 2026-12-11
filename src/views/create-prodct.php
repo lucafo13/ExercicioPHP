@@ -1,5 +1,6 @@
 <?php
-    use app\models\Product;
+    namespace App\views;
+    use App\models\Product;
 session_start();
     if(!isset($_SESSION["produto"])){
         $_SESSION["produto"] = [];

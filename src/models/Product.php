@@ -1,8 +1,7 @@
 <?php
     namespace App\models;
 
-    use app\models\Interfaces\Discountable;
-    require_once __DIR__ .  "/../../vendor/autoload.php";
+    use App\models\Interfaces\Discountable;
        class Product implements Discountable{
         
         public function __construct(private string $name,

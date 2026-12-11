@@ -1,7 +1,7 @@
 <?php
-    
-    require_once __DIR__ . "/../models/cart.php";
-    require_once __DIR__ . "/../models/Product.php";
+    namespace App\views;
+    use App\models\Cart;
+    use App\models\Product;    
     session_start();
 
 

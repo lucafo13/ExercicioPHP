@@ -1,7 +1,7 @@
 <?php
 
     namespace app\models;
-    use app\models\Product;
+    use App\models\Product;
 class Cart{
         protected array $products = [];
 

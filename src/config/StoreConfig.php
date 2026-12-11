@@ -1,5 +1,5 @@
 <?php
-    namespace app\config;
+    namespace App\config;
     class StoreConfig{
         private const STORE_NAME = "Resenha no clubex";
         private const CURRENCY = "R$";
