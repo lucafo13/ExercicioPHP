@@ -1,5 +1,4 @@
 <?php
-
     require __DIR__ . "/../Interfaces/LoggerInterface.php";
 
     class FlieLogger implements LoggerInterface{
@@ -7,4 +6,5 @@
             return "FileLogging...";
         }
     }
+
 ?>

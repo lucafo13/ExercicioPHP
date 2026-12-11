@@ -1,6 +1,6 @@
 <?php
-    require __DIR__ .  "/../../vendor/autoload.php";
-    require __DIR__ . "/Interfaces/Discountable.php";
+    require_once __DIR__ .  "/../../vendor/autoload.php";
+    require_once __DIR__ . "/Interfaces/Discountable.php";
        class Product implements Discountable{
         
         public function __construct(private string $name,
