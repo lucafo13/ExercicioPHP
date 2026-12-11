@@ -1,5 +1,6 @@
 <?php
     namespace App\views;
+    require __DIR__ . "/../../vendor/autoload.php";
     use App\models\Cart;
     use App\models\Product;    
     session_start();

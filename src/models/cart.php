@@ -1,6 +1,6 @@
 <?php
 
-    namespace app\models;
+    namespace App\models;
     use App\models\Product;
 class Cart{
         protected array $products = [];
